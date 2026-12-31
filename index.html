@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sovg'a</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <dialog id="register" open>
+      <h1>Ro'yxatdan o'tish</h1>
+
+      <form id="registerForm">
+        <label for="ism">Ismingiz:</label><br />
+        <input id="ism" type="text" placeholder="Otabek" required /><br /><br />
+
+        <label for="email">Email:</label><br />
+        <input
+          id="email"
+          type="email"
+          placeholder="example@gmail.com"
+          required
+        /><br /><br />
+
+        <button type="submit" class="s-button">Kirish</button>
+      </form>
+    </dialog>
+    <div class="container" id="asosiySayt">
+      <nav class="navbar">
+        <h1 class="logo">🎁 Sovg'a<span>King</span></h1>
+
+        <ul class="nav-links">
+          <li><a href="#about" id="About">About</a></li>
+          <li><a href="#contact" id="Contact">Contact</a></li>
+          <li><a href="#services" id="Services">Services</a></li>
+          <li>
+            <button type="button" id="profileBtn">👤 Profil</button>
+          </li>
+        </ul>
+      </nav>
+      <br />
+      <hr />
+      <section class="countdown-section">
+        <h2>🎄 Yangi 2027-yilgacha</h2>
+        <p>✨ Yangi yil mo'jizasiga oz qoldi! ✨</p>
+
+        <div class="countdown-container">
+          <div class="time-box">
+            <span id="days">00</span>
+            <small>Kun</small>
+          </div>
+
+          <div class="time-box">
+            <span id="hours">00</span>
+            <small>Soat</small>
+          </div>
+
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <small>Daqiqa</small>
+          </div>
+
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <small>Soniya</small>
+          </div>
+        </div>
+
+        <h2 id="newYearMessage"></h2>
+      </section>
+      <br />
+      <hr />
+      <br />
+      <header>
+        <div class="marquee-box"></div>
+        <div class="yut">
+          <div class="card">
+            <img src="../src/image.jfif" alt="Sovg'a rasmi" />
+            <details>
+              <summary>Sirli quti — meni bos!</summary>
+              <p>Salom! Men yashirin matnman 🎁</p>
+              <p>Meni topdingiz! 🎉</p>
+            </details>
+            <button type="button" class="see-more">See more 🎁</button>
+          </div>
+          <div class="card">
+            <img src="../src/image.jfif" alt="Sovg'a rasmi" />
+            <details>
+              <summary>Sirli quti — meni bos!</summary>
+              <p>Salom! Men yashirin matnman 🎁</p>
+              <p>Meni topdingiz! 🎉</p>
+            </details>
+            <button type="button" class="see-more">See more 🎁</button>
+          </div>
+          <!-- 3-sovg'a -->
+          <div class="card">
+            <div class="gift-icon">💎</div>
+            <h3>Olmos sovg'a</h3>
+            <p>Sizni sirli olmos kutmoqda!</p>
+            <button type="button" class="see-more">🎁 Sovg'ani ochish</button>
+          </div>
+
+          <!-- 4-sovg'a -->
+          <div class="card">
+            <div class="gift-icon">🚗</div>
+            <h3>Super sovg'a</h3>
+            <p>Ajoyib virtual avtomobil!</p>
+            <button type="button" class="see-more">🎁 Sovg'ani ochish</button>
+          </div>
+
+          <!-- 5-sovg'a -->
+          <div class="card">
+            <div class="gift-icon">👑</div>
+            <h3>Qirollik sovg'asi</h3>
+            <p>Haqiqiy Sovg'aKing chempioni!</p>
+            <button type="button" class="see-more">🎁 Sovg'ani ochish</button>
+          </div>
+        </div>
+      </header>
+      <br />
+      <hr />
+      <br />
+      <br />
+      <main id="services" class="main-section">
+        <div class="main-content">
+          <h1>🎁 Sovg'aKing olamiga xush kelibsiz!</h1>
+
+          <p>
+            Biz bilan har bir kun bayram! 🎉 Sirli sovg'alarni oching, ajoyib
+            syurprizlarni kashf eting va quvonch ulashing! ❤️
+          </p>
+
+          <a href="#contact" class="main-button"> 💌 Biz bilan bog'lanish </a>
+        </div>
+      </main>
+      <br />
+      <hr />
+      <section class="games-section" id="games">
+        <h2>🎮 Sovg'aKing o'yinlari</h2>
+        <p>Omadingizni sinab ko'ring va virtual sovg'alar yuting!</p>
+
+        <div class="games-container">
+          <div class="game-card">
+            <h3>🎡 Omad g'ildiragi</h3>
+            <p>G'ildirakni aylantirib, sovg'a yuting!</p>
+            <div class="wheel-wrapper">
+              <div class="wheel-pointer">▼</div>
+
+              <div class="wheel" id="wheel">
+                <span class="wheel-label">💎</span>
+                <span class="wheel-label">🏆</span>
+                <span class="wheel-label">👑</span>
+                <span class="wheel-label">🚗</span>
+                <span class="wheel-label">⭐</span>
+              </div>
+            </div>
+            <button type="button" class="s-button" id="spinBtn">
+              🎡 Aylantirish
+            </button>
+            <p id="spinResult"></p>
+          </div>
+
+          <div class="game-card">
+            <h3>🎁 Sovg'ani top!</h3>
+            <p>Uchta qutidan bittasini tanlang!</p>
+
+            <div class="gift-choices">
+              <button type="button" class="gift-choice">🎁</button>
+              <button type="button" class="gift-choice">🎁</button>
+              <button type="button" class="gift-choice">🎁</button>
+            </div>
+
+            <p id="gameResult"></p>
+          </div>
+        </div>
+      </section>
+      <br />
+      <hr />
+      <br />
+      <section id="contact">
+        <h2>📩 Biz bilan bog'laning</h2>
+        <p>Savolingiz yoki taklifingiz bormi? Bizga yozing!</p>
+
+        <form
+          id="contactForm"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="access_key"
+            value="0906316b-fe16-4e82-bfe4-3ebf2b30e5ca"
+          />
+
+          <input
+            type="hidden"
+            name="subject"
+            value="SovgaKing saytidan yangi xabar"
+          />
+
+          <input type="text" name="name" placeholder="Ismingiz" required />
+          <br /><br />
+
+          <input type="email" name="email" placeholder="Emailingiz" required />
+          <br /><br />
+
+          <textarea
+            name="message"
+            placeholder="Xabaringizni yozing..."
+            required
+          ></textarea>
+          <br /><br />
+
+          <button type="submit" class="s-button">📨 Xabar yuborish</button>
+        </form>
+      </section>
+      <section class="greeting-section">
+        <h2>💌 Yangi yil tabriknomasi</h2>
+        <p>Ismingizni yozing va maxsus tabrik oling!</p>
+
+        <input
+          type="text"
+          id="greetingName"
+          placeholder="Ismingizni kiriting"
+          maxlength="40"
+        />
+
+        <button type="button" id="createGreeting">
+          🎁 Tabriknoma yaratish
+        </button>
+
+        <div id="greetingCard" class="greeting-card" hidden>
+          <h2>🎄 Yangi yilingiz muborak!</h2>
+          <h3 id="greetingPerson"></h3>
+
+          <p>
+            🎅 Yangi 2027-yil sizga baxt, sog'lik, omad va quvonch olib kelsin!
+            Barcha orzularingiz amalga oshsin! 🎁
+          </p>
+
+          <p>❄️✨🎄✨❄️</p>
+        </div>
+      </section>
+      <section class="wishes-section">
+        <h2>🌟 Yangi yil tilaklari devori</h2>
+        <p>2027-yil uchun eng yaxshi tilagingizni yozing!</p>
+
+        <input
+          type="text"
+          id="wishName"
+          placeholder="Ismingiz"
+          maxlength="40"
+        />
+
+        <textarea
+          id="wishText"
+          placeholder="Yangi yil tilagingiz..."
+          maxlength="300"
+        ></textarea>
+
+        <button type="button" id="addWish">💌 Tilak qoldirish</button>
+
+        <div id="wishesList"></div>
+      </section>
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-box">
+            <h2>🎁 Sovg'a<span>King</span></h2>
+            <p>
+              Sovg'alar va quvonch olamiga xush kelibsiz! Biz bilan har bir kun
+              bayram! 🎉
+            </p>
+          </div>
+
+          <div class="footer-box">
+            <h3>🔗 Tezkor havolalar</h3>
+            <a href="#asosiySayt">🏠 Bosh sahifa</a>
+            <a href="#services">🎁 Sovg'alar</a>
+            <a href="#contact">📩 Bog'lanish</a>
+          </div>
+
+          <div class="footer-box">
+            <h3>📞 Aloqa</h3>
+            <p>📧 nargizaergasheva86@gmail.com</p>
+            <p>🌍 O'zbekiston</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Sovg'aKing. Barcha huquqlar himoyalangan. 👑</p>
+          <p>❤️ Otabek tomonidan yaratilgan</p>
+        </div>
+      </footer>
+    </div>
+    <dialog id="giftModal" class="gift-modal">
+      <button type="button" id="closeGift">✕</button>
+
+      <h2>🎁 Sirli sovg'a!</h2>
+      <p>Tabriklaymiz! Siz uchun ajoyib sovg'a tayyor!</p>
+      <p>✨ Tez orada yana ko'plab syurprizlar bo'ladi!</p>
+    </dialog>
+    <dialog id="thankModal" class="gift-modal">
+      <h2>💌 Rahmat!</h2>
+      <p>Xabaringiz muvaffaqiyatli yuborildi! 🎉</p>
+      <p>Tez orada javob beramiz! ❤️</p>
+      <button type="button" id="closeThank" class="s-button">Yopish ✖</button>
+    </dialog>
+    <dialog id="profileModal">
+      <h2>👤 Mening profilim</h2>
+
+      <p>👑 Ism: <span id="profileName"></span></p>
+      <p>📧 Email: <span id="profileEmail"></span></p>
+      <button type="button" id="closeProfile">✖</button>
+    </dialog>
+    <div id="snow-container" aria-hidden="true"></div>
+    <div id="fireworks-container" aria-hidden="true"></div>
+
+    <button type="button" id="testFireworks">🎆 Feyerverkni sinash</button>
+    <script src="./script.js"></script>
+  </body>
+</html>
